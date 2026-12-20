@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use these computations, please cite the paper and this repository."
+title: "Ramanujan's ternary quadratic form and the last fourteen candidates on the Jagy–Kaplansky–Schiemann list: computations"
+authors:
+  - given-names: Julius
+    family-names: Chandler
+    affiliation: XTT
+    orcid: "https://orcid.org/0009-0002-4023-0380"
+repository-code: "https://github.com/xttglobal/ramanujan-ternary-form-and-regular-ternary-forms"
+license: Apache-2.0
+version: "1.0.0"
+date-released: 2026-12-20
+keywords:
+  - "ternary quadratic forms"
+  - "regularity"
+  - "quadratic twists"
+  - "half-integral weight"
+  - "self-conjugate cores"
+preferred-citation:
+  type: unpublished
+  title: "Ramanujan's ternary quadratic form and the last fourteen candidates on the Jagy–Kaplansky–Schiemann list"
+  authors:
+    - given-names: Julius
+      family-names: Chandler
+      affiliation: XTT
+      orcid: "https://orcid.org/0009-0002-4023-0380"
+  year: 2026
