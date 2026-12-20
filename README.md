@@ -1,6 +1,6 @@
 # Ramanujan's ternary quadratic form and the last fourteen candidates on the Jagy–Kaplansky–Schiemann list
 
-This repository accompanies Julius Chandler's paper of the same title (link to be added). See [citation details](CITATION.cff). The paper determines the exceptions to Ramanujan's form and proves regularity for the last fourteen candidates on the Jagy–Kaplansky–Schiemann list. It uses the zero theorems of Alpöge and Anthropic's Claude for primitive odd quadratic Dirichlet characters and of OpenAI for elliptic curves over the rationals. The programs check the theta and lift identities, recompute the bounds and test the finite ranges. Sections 2–10 explain how these calculations prove the results.
+This repository accompanies Julius Chandler's paper of the same title ([doi:10.5281/zenodo.25444944](https://doi.org/10.5281/zenodo.25444944)). See [citation details](CITATION.cff). The paper determines the exceptions to Ramanujan's form and proves regularity for the last fourteen candidates on the Jagy–Kaplansky–Schiemann list. It uses the zero theorems of Alpöge and Anthropic's Claude for primitive odd quadratic Dirichlet characters and of OpenAI for elliptic curves over the rationals. The programs check the theta and lift identities, recompute the bounds and test the finite ranges. Sections 2–10 explain how these calculations prove the results.
 
 ## Results
 
